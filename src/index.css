@@ -1,0 +1,425 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* MamaAlert Maternal Health Design System - Modern & Professional */
+
+@layer base {
+  :root {
+    /* Background Colors */
+    --background: 0 0% 99%;
+    --foreground: 220 13% 18%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 13% 18%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 13% 18%;
+    
+    /* Primary Brand - Soft Vibrant Red */
+    --primary: 348 86% 65%;
+    --primary-light: 348 86% 75%;
+    --primary-dark: 348 86% 55%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Secondary Colors - Warm Neutrals */
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 220 13% 18%;
+    
+    /* Muted Colors */
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
+    
+    /* Accent Colors - Gold & Soft Pink */
+    --accent: 38 95% 85%;
+    --accent-gold: 43 84% 65%;
+    --accent-pink: 340 82% 90%;
+    --accent-foreground: 220 13% 18%;
+    
+    /* Coral theme for Emergency Planning */
+    --coral-50: 14 100% 96%;
+    --coral-100: 13 100% 89%;
+    --coral-200: 12 100% 82%;
+    --coral-600: 11 88% 60%;
+    --coral-800: 11 80% 45%;
+    --coral-950: 11 70% 15%;
+    
+    /* Semantic Colors */
+    --success: 142 76% 36%;
+    --warning: 38 92% 50%;
+    --destructive: 0 84% 60%;
+    --emergency: 348 86% 65%;
+    --destructive-foreground: 0 0% 98%;
+    
+    /* UI Elements */
+    --border: 220 13% 91%;
+    --input: 220 13% 96%;
+    --ring: 348 86% 65%;
+    --radius: 1rem;
+    
+    /* Custom Design Tokens */
+    --shadow-soft: 0 2px 8px -2px hsl(220 13% 18% / 0.08);
+    --shadow-medium: 0 4px 16px -4px hsl(220 13% 18% / 0.12);
+    --shadow-large: 0 8px 24px -8px hsl(220 13% 18% / 0.16);
+  }
+
+  .dark {
+    /* Deep gray backgrounds for consistency */
+    --background: 222 20% 10%;
+    --foreground: 220 14% 96%;
+    --card: 222 20% 13%;
+    --card-foreground: 220 14% 96%;
+    --popover: 222 20% 13%;
+    --popover-foreground: 220 14% 96%;
+    
+    /* MamaAlert brand pink/red - consistent with light mode */
+    --primary: 348 86% 65%;
+    --primary-light: 348 86% 75%;
+    --primary-dark: 348 86% 55%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Dark mode secondary - subtle gray with light text */
+    --secondary: 222 20% 18%;
+    --secondary-foreground: 220 14% 96%;
+    
+    /* Muted colors with better contrast */
+    --muted: 222 20% 18%;
+    --muted-foreground: 220 9% 75%;
+    
+    /* Accent colors adapted for dark mode */
+    --accent: 222 20% 20%;
+    --accent-gold: 43 84% 55%;
+    --accent-pink: 340 82% 70%;
+    --accent-foreground: 220 14% 96%;
+    
+    /* Coral theme for Emergency Planning - Dark mode */
+    --coral-50: 11 70% 15%;
+    --coral-100: 11 70% 20%;
+    --coral-200: 11 70% 30%;
+    --coral-600: 11 88% 70%;
+    --coral-800: 11 80% 75%;
+    --coral-950: 11 70% 90%;
+    
+    /* Semantic colors */
+    --success: 142 76% 45%;
+    --warning: 38 92% 60%;
+    --emergency: 348 86% 65%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    
+    /* UI Elements */
+    --border: 222 20% 22%;
+    --input: 222 20% 18%;
+    --ring: 348 86% 65%;
+    
+    /* Custom Design Tokens for Dark Mode */
+    --shadow-soft: 0 2px 8px -2px hsl(0 0% 0% / 0.3);
+    --shadow-medium: 0 4px 16px -4px hsl(0 0% 0% / 0.4);
+    --shadow-large: 0 8px 24px -8px hsl(0 0% 0% / 0.5);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Custom utilities for MamaAlert - Modern Design System */
+@layer utilities {
+  .naira-format {
+    font-variant-numeric: tabular-nums;
+  }
+  
+  /* Shadow Utilities */
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+  
+  .shadow-large {
+    box-shadow: var(--shadow-large);
+  }
+  
+  /* Animation Utilities */
+  .emergency-pulse {
+    animation: emergency-pulse 2s infinite;
+  }
+  
+  .bounce-subtle {
+    animation: bounce-subtle 0.6s ease-out;
+  }
+  
+  .slide-up {
+    animation: slide-up 0.3s ease-out;
+  }
+  
+  .scale-in {
+    animation: scale-in 0.2s ease-out;
+  }
+  
+  /* Card Hover Effects */
+  .card-hover {
+    transition: all 0.2s ease-out;
+  }
+  
+  .card-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-medium);
+  }
+  
+  /* Button Animations */
+  .btn-press {
+    transition: transform 0.1s ease-out;
+  }
+  
+  .btn-press:active {
+    transform: scale(0.98);
+  }
+  
+  /* Keyframes */
+  @keyframes emergency-pulse {
+    0%, 100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+    50% {
+      transform: scale(1.05);
+      opacity: 0.9;
+      box-shadow: 0 0 20px hsl(var(--emergency) / 0.3);
+    }
+  }
+  
+  @keyframes bounce-subtle {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-4px); }
+  }
+  
+  @keyframes slide-up {
+    0% { 
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% { 
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes scale-in {
+    0% { 
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    100% { 
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+  @keyframes emergency-pulse {
+    0%, 100% {
+      transform: scale(1);
+      box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
+    }
+    50% {
+      transform: scale(1.05);
+      box-shadow: 0 0 0 10px rgba(239, 68, 68, 0);
+    }
+  }
+}
+
+/* Emergency specific styles */
+.emergency-pulse {
+  animation: emergency-pulse 1.5s ease-in-out infinite;
+}
+
+.shadow-emergency {
+  box-shadow: 0 8px 25px -5px rgba(239, 68, 68, 0.4), 0 20px 40px -10px rgba(239, 68, 68, 0.1);
+}
+
+/* Landscape emergency button */
+.landscape-button {
+  min-width: 280px;
+  aspect-ratio: 3/1;
+}
+
+/* Floating animation for fetal tracker and decorative elements */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-10px) scale(1.02);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Heartbeat animation for auth page */
+@keyframes heartbeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+  10%, 30% {
+    transform: scale(1.1);
+  }
+  20%, 40% {
+    transform: scale(1);
+  }
+}
+
+.animate-heartbeat {
+  animation: heartbeat 2s ease-in-out infinite;
+}
+
+/* Bounce subtle for success states */
+@keyframes bounce-subtle-auth {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-bounce-subtle {
+  animation: bounce-subtle-auth 0.8s ease-in-out;
+}
+
+/* Fetal Tracker Animations - Flo Style */
+@keyframes fetus-float {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-8px) translateX(2px) rotate(1deg);
+  }
+  50% {
+    transform: translateY(-12px) translateX(0px) rotate(0deg);
+  }
+  75% {
+    transform: translateY(-8px) translateX(-2px) rotate(-1deg);
+  }
+}
+
+@keyframes bubble-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.15;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.25;
+  }
+}
+
+@keyframes ring-progress {
+  from {
+    stroke-dashoffset: 1000;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes milestone-pop {
+  0% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+.animate-fetus-float {
+  animation: fetus-float 6s ease-in-out infinite;
+}
+
+.animate-bubble-pulse {
+  animation: bubble-pulse 4s ease-in-out infinite;
+}
+
+.animate-milestone-pop {
+  animation: milestone-pop 0.5s ease-out;
+}
+
+.shimmer-effect {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.1) 50%,
+    transparent 100%
+  );
+  background-size: 1000px 100%;
+  animation: shimmer 3s infinite;
+}
+
+/* Gold/Amber color utilities with dark mode support */
+.gold-50,
+.dark .gold-50 { color: hsl(48 100% 96%); }
+.dark .gold-50 { color: hsl(48 100% 20%); }
+
+.gold-100,
+.dark .gold-100 { color: hsl(48 96% 89%); }
+.dark .gold-100 { color: hsl(48 96% 30%); }
+
+.gold-200,
+.dark .gold-200 { color: hsl(48 97% 77%); }
+.dark .gold-200 { color: hsl(48 97% 40%); }
+
+.gold-500,
+.dark .gold-500 { color: hsl(45 93% 47%); }
+
+.gold-700,
+.dark .gold-700 { color: hsl(32 95% 44%); }
+.dark .gold-700 { color: hsl(32 95% 60%); }
+
+.gold-800,
+.dark .gold-800 { color: hsl(32 95% 44%); }
+.dark .gold-800 { color: hsl(32 95% 70%); }
+
+.bg-gold-50,
+.dark .bg-gold-50 { background-color: hsl(48 100% 96%); }
+.dark .bg-gold-50 { background-color: hsl(48 100% 15%); }
+
+.bg-gold-500,
+.dark .bg-gold-500 { background-color: hsl(45 93% 47%); }
+
+.border-gold-200,
+.dark .border-gold-200 { border-color: hsl(48 97% 77%); }
+.dark .border-gold-200 { border-color: hsl(48 97% 30%); }
+
+.text-gold-700,
+.dark .text-gold-700 { color: hsl(32 95% 44%); }
+.dark .text-gold-700 { color: hsl(32 95% 65%); }
+
+.text-gold-800,
+.dark .text-gold-800 { color: hsl(32 95% 44%); }
+.dark .text-gold-800 { color: hsl(32 95% 75%); }

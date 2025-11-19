@@ -1,0 +1,16 @@
+project_id = "iucpulkisaslruevopvz"
+
+[functions.send-emergency-sms]
+verify_jwt = false
+
+[functions.send-termii-sms]
+verify_jwt = false
+
+[functions.send-vaccine-reminder]
+verify_jwt = false
+
+[functions.ai-nurse-chat]
+verify_jwt = false
+
+[functions.speech-to-text]
+verify_jwt = false
